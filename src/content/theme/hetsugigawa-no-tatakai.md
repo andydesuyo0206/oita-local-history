@@ -2,7 +2,7 @@
 title: 戸次川の戦い — 豊後の落日
 subtitle: 「釣り野伏せ」にかかった連合軍
 description: 鶴賀城を救おうと川を渡った大友・豊臣連合軍は、島津家久の罠にはまりました。繁栄の府内が焼かれ、大友氏の運命が傾いた戦いです。
-order: 10
+order: 6
 icon: castle
 photo:
   src: /images/sekkeiji-hetsugigawa-kuyoto.jpg

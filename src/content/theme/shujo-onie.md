@@ -2,7 +2,7 @@
 title: 修正鬼会 — 鬼が舞う夜
 subtitle: 千二百年続く六郷満山の火祭り
 description: 松明の炎の中、鬼が堂内を舞う旧正月の行事。国東半島に千二百年伝わる、神仏習合の祈りのかたちです。
-order: 7
+order: 1
 icon: taimatsu
 photo:
   src: /images/shujo-onie.jpg

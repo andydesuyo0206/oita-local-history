@@ -2,7 +2,7 @@
 title: キリシタンの光と影
 subtitle: 世界を歩いた豊後の信徒たち
 description: 宗麟の保護で栄えた信仰は、禁教の時代に苛烈な試練を迎えます。ペトロ岐部と伊東マンショ、ふたりの生涯から。
-order: 4
+order: 5
 icon: cross
 photo:
   src: /images/ito-mancio.jpg

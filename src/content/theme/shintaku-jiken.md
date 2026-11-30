@@ -2,7 +2,7 @@
 title: 宇佐八幡宮神託事件
 subtitle: 皇位の行方を決めた、宇佐からの神託
 description: 769年、僧・道鏡の皇位をめぐる神託の真偽を確かめに、和気清麻呂が宇佐へ。日本史の転換点は大分で起きました。
-order: 5
+order: 2
 icon: torii
 photo:
   src: /images/usa-jingu.jpg

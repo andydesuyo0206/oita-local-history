@@ -2,7 +2,7 @@
 title: 温泉の歴史
 subtitle: 「おんせん県」ができるまで
 description: 古代から知られた別府の湯が、港と鉄道の時代を経て日本一の温泉都市になるまでの物語。
-order: 3
+order: 9
 icon: yukemuri
 photo:
   src: /images/beppu-yukemuri.jpg

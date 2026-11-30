@@ -2,7 +2,7 @@
 title: 豊後の三賢 — 郷里から学問を築いた三人
 subtitle: 梅園・萬里・淡窓
 description: 国東の哲学者・三浦梅園、日出の蘭学者・帆足萬里、日田の教育者・広瀬淡窓。江戸後期の豊後が生んだ、三人の学者の物語です。
-order: 9
+order: 7
 icon: school
 photo:
   src: /images/miura-baien-kyutaku.jpg
