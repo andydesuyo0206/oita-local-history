@@ -12,8 +12,10 @@ const regions = [
   { id: 'hita', label: '日田', x: 107, y: 178, href: '/area/hita/', labelPos: 'bottom' },
   { id: 'beppu', label: '別府', x: 280, y: 196, href: '/area/beppu/', labelPos: 'top' },
   { id: 'yufuin', label: '由布院', x: 242, y: 210, href: '/area/yufuin/', labelPos: 'bottom' },
-  { id: 'funai', label: '府内', x: 333, y: 211, href: '/area/funai/', labelPos: 'bottom' },
-  { id: 'usuki', label: '臼杵', x: 386, y: 262, href: '/area/usuki/', labelPos: 'right' }, // 真下だと佐伯の点に触れ、左だと府内のラベルと衝突するため右（海側）へ
+  { id: 'funai', label: '府内', x: 333, y: 211, href: '/area/funai/', labelPos: 'right' }, // 臼杵のラベル（左）との衝突を避けて右へ
+  { id: 'usuki', label: '臼杵', x: 384, y: 256, href: '/area/usuki/', labelPos: 'left' }, // 津久見との間隔を確保するため少し内陸へ。ラベルは内陸（左）側へ出す
+  // 津久見：実座標は臼杵と佐伯のあいだ。海岸線から少し内陸へ寄せている
+  { id: 'tsukumi', label: '津久見', x: 410, y: 288, href: '/area/tsukumi/', labelPos: 'right' },
   { id: 'taketa', label: '竹田', x: 261, y: 318, href: '/area/taketa/', labelPos: 'bottom' },
   { id: 'saiki', label: '佐伯', x: 422, y: 320, href: '/area/saiki/', labelPos: 'bottom' },
 ] as const;
@@ -141,6 +143,13 @@ const OITA_PATH =
     left: calc(100% - 6px);
     transform: translateY(-50%);
   }
+  /* ラベルを点の左側に出す場合 */
+  .region-hit.label-left .region-label {
+    top: 50%;
+    left: auto;
+    right: calc(100% - 6px);
+    transform: translateY(-50%);
+  }
   .region-hit:hover .region-label,
   .region-hit:focus .region-label {
     color: var(--shu);
@@ -152,6 +161,15 @@ const OITA_PATH =
     margin-top: 0.6rem;
   }
   @media (max-width: 600px) {
+    /* 狭い画面では隣り合う地域（臼杵・津久見・佐伯など）の48px四角が重なって
+       誤タップになるため、タップ対象を「点」と「ラベル」だけに絞る */
+    .region-hit {
+      pointer-events: none;
+    }
+    .region-circle,
+    .region-label {
+      pointer-events: auto;
+    }
     .region-label {
       font-size: 0.78rem;
     }
