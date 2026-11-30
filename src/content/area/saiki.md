@@ -22,6 +22,10 @@ sources:
     url: https://ja.wikipedia.org/wiki/%E4%BD%90%E4%BC%AF%E8%97%A9
   - label: 佐伯市歴史資料館（佐伯市観光ナビ）
     url: https://www.visit-saiki.jp/spots/detail/547d239c-ae48-4db3-9653-15795e5044b6
+  - label: 毛利高政（Wikipedia）
+    url: https://ja.wikipedia.org/wiki/%E6%AF%9B%E5%88%A9%E9%AB%98%E6%94%BF
+  - label: 佐伯市（Wikipedia）
+    url: https://ja.wikipedia.org/wiki/%E4%BD%90%E4%BC%AF%E5%B8%82
 ---
 
 県南部・佐伯市は、リアス海岸の豊かな海に開かれた城下町です。その礎を築いたのが、**毛利高政**でした。
