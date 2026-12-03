@@ -8,10 +8,14 @@ const regions = [
   // 海沿いの町（中津・杵築・臼杵）は実座標だと点が海岸線に重なるため、視認性優先で少し内陸へ
   { id: 'nakatsu', label: '中津', x: 202, y: 79, href: '/area/nakatsu/', labelPos: 'bottom' },
   { id: 'usa-kunisaki', label: '宇佐・国東', x: 278, y: 81, href: '/area/usa-kunisaki/', labelPos: 'right' }, // 5文字と長く、中津・別府のラベルと衝突するため右（海側の空き）へ
-  { id: 'kitsuki', label: '杵築', x: 316, y: 146, href: '/area/kitsuki/', labelPos: 'right' },
+  { id: 'kitsuki', label: '杵築', x: 326, y: 138, href: '/area/kitsuki/', labelPos: 'right' },
+  // 姫島：国東半島の沖の島。本土の県境の外（海上）に置く
+  { id: 'himeshima', label: '姫島', x: 338, y: 25, href: '/area/himeshima/', labelPos: 'right' },
+  // 日出：実座標は杵築と別府のあいだ。海岸線より内側へ寄せ、ラベルは内陸（左）側に出す
+  { id: 'hiji', label: '日出', x: 296, y: 160, href: '/area/hiji/', labelPos: 'left' },
   { id: 'hita', label: '日田', x: 107, y: 178, href: '/area/hita/', labelPos: 'bottom' },
-  { id: 'beppu', label: '別府', x: 280, y: 196, href: '/area/beppu/', labelPos: 'top' },
-  { id: 'yufuin', label: '由布院', x: 242, y: 210, href: '/area/yufuin/', labelPos: 'bottom' },
+  { id: 'beppu', label: '別府', x: 280, y: 196, href: '/area/beppu/', labelPos: 'bottom' }, // 日出のラベルとの衝突を避けて下へ
+  { id: 'yufuin', label: '由布院', x: 242, y: 210, href: '/area/yufuin/', labelPos: 'left' }, // 別府のラベル（下）との衝突を避けて左へ
   { id: 'funai', label: '府内', x: 333, y: 211, href: '/area/funai/', labelPos: 'right' }, // 臼杵のラベル（左）との衝突を避けて右へ
   { id: 'usuki', label: '臼杵', x: 384, y: 256, href: '/area/usuki/', labelPos: 'left' }, // 津久見との間隔を確保するため少し内陸へ。ラベルは内陸（左）側へ出す
   // 津久見：実座標は臼杵と佐伯のあいだ。海岸線から少し内陸へ寄せている

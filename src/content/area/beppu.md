@@ -2,7 +2,7 @@
 title: 別府
 subtitle: 漁村から温泉都市へ
 description: 明治の港と鉄道、そして「別府観光の父」油屋熊八。漁村が日本一の温泉都市になるまでの物語。
-order: 6
+order: 2
 icon: yukemuri
 photo:
   src: /images/beppu-yukemuri.jpg

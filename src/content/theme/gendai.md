@@ -2,7 +2,7 @@
 title: 現代の大分
 subtitle: 新産都から「おんせん県」まで
 description: 鉄とコンビナートの時代、一村一品運動、そして世界が訪れたワールドカップ。戦後大分の歩みです。
-order: 11
+order: 13
 icon: stadium
 photo:
   src: /images/oita-stadium.jpg

@@ -2,7 +2,7 @@
 title: 府内（大分市）
 subtitle: 大友宗麟と南蛮文化の都
 description: 戦国時代、南蛮貿易で栄えた国際都市・豊後府内。キリシタン大名・大友宗麟の栄光と挫折の舞台です。
-order: 2
+order: 1
 icon: ship
 photo:
   src: /images/funai-castle.jpg

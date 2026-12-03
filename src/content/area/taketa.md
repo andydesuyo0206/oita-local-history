@@ -2,7 +2,7 @@
 title: 竹田
 subtitle: 「荒城の月」の岡城と中川氏の城下町
 description: 断崖の岡城は国指定史跡・日本百名城。1594年の入封から明治まで、一度も移封なく続いた中川氏の物語。
-order: 4
+order: 10
 icon: castle
 photo:
   src: /images/oka-castle.jpg

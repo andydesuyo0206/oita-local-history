@@ -2,7 +2,7 @@
 title: 臼杵
 subtitle: 国宝の磨崖仏が見守る城下町
 description: 国宝・特別史跡の臼杵石仏で知られる城下町。誰が何のために彫ったのか、いまも謎に包まれています。
-order: 3
+order: 11
 icon: sekibutsu
 photo:
   src: /images/usuki-sekibutsu.jpg

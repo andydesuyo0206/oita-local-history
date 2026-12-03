@@ -2,7 +2,7 @@
 title: 津久見
 subtitle: 宗麟が眠る港町、石灰とみかんの町
 description: 大友宗麟が最期を迎えた地。石灰石とセメント、日本最古の柑橘の木、遠洋マグロの島・保戸島——津久見湾を囲む港町の物語です。
-order: 11
+order: 12
 icon: cross
 photo:
   src: /images/otomo-sorin-bosho.jpg

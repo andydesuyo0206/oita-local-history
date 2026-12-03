@@ -2,7 +2,7 @@
 title: 宇佐・国東
 subtitle: 八幡信仰と仏の里
 description: 全国八幡宮の総本宮・宇佐神宮と、山岳仏教が花開いた国東半島の六郷満山。大分の古代史はここから始まります。
-order: 1
+order: 6
 icon: torii
 photo:
   src: /images/usa-jingu.jpg

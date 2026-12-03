@@ -2,7 +2,7 @@
 title: 杵築
 subtitle: 「サンドイッチ型」の城下町
 description: 南北の高台に武家屋敷、谷間に商人の町。松平氏三万二千石が築いた、他に類を見ない立体的な城下町です。
-order: 9
+order: 5
 icon: saka
 photo:
   src: /images/kitsuki-suyanosaka.jpg

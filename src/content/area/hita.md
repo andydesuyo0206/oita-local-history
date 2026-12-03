@@ -2,7 +2,7 @@
 title: 日田
 subtitle: 天領の町と日本最大の私塾
 description: 九州で代官が常駐した天領は長崎と日田だけ。豪商の町・豆田町と、広瀬淡窓の咸宜園が残ります。
-order: 8
+order: 9
 icon: school
 photo:
   src: /images/kangien.jpg
