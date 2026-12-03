@@ -2,7 +2,7 @@
 title: 双葉山 — 69連勝の横綱
 subtitle: 宇佐が生んだ「相撲の神様」
 description: 右目にハンデを負いながら、前人未到の69連勝を築いた横綱・双葉山。宇佐の少年が「相撲の神様」と呼ばれるまでの物語です。
-order: 12
+order: 14
 icon: stadium
 photo:
   src: /images/futabayama-keiko.jpg
