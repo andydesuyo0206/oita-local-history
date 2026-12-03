@@ -1,0 +1,10 @@
+{
+  // 静的サイト（dist/）をそのまま公開する設定。
+  // 設定ファイルが無いと、デプロイ時に wrangler が Cloudflare アダプタを自動導入し、
+  // 互換日付が「実行日」になって workerd 未対応の日付で失敗することがあるため、固定する。
+  "name": "oita-local-history",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./dist"
+  }
+}
