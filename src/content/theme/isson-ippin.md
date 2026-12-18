@@ -2,7 +2,7 @@
 title: 一村一品運動 — 「梅栗植えてハワイへ行こう」から世界へ
 subtitle: 山あいの町の挑戦が、県の運動になるまで
 description: 1961年、日田郡大山町が「梅栗植えてハワイへ行こう」を合言葉に始めた村おこし。これに目をつけた平松守彦知事が、大分県全体へ広げた一村一品運動のあらましをたどります。
-order: 15
+order: 18
 icon: taimatsu
 photo:
   src: /images/showa-no-machi-roman-gura.jpg

@@ -2,7 +2,7 @@
 title: 南蛮貿易とキリシタン文化
 subtitle: 府内が「西洋への窓」だった時代
 description: 大友宗麟のもと、豊後府内はポルトガル貿易とキリスト教文化の拠点となりました。
-order: 4
+order: 5
 icon: ship
 photo:
   src: /images/funai-castle.jpg

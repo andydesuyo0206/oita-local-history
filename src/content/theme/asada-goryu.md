@@ -2,7 +2,7 @@
 title: 麻田剛立 — 月に名を残した天文学者
 subtitle: 杵築から大坂へ、星を見つめた医師
 description: 杵築藩の儒学者の子に生まれ、独学で天文学を究めた麻田剛立。官の暦も外した日食を言い当て、寛政暦を生んだ弟子たちを育てた、江戸の天文学者の物語です。
-order: 9
+order: 11
 icon: school
 photo:
   src: /images/asada-goryu-birthplace.jpg

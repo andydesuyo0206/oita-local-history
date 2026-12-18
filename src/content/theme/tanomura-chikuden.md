@@ -2,7 +2,7 @@
 title: 田能村竹田 — 詩と画に生きた岡藩の文人
 subtitle: 竹田が生んだ南画の巨匠
 description: 岡藩の藩医の子に生まれ、藩の改革を訴えて挫折し、詩と画に生きた田能村竹田。頼山陽らと交わり、江戸後期の南画（文人画）を代表する画家となった人物です。
-order: 10
+order: 12
 icon: yamajiro
 photo:
   src: /images/tanomura-chikuden-cranes.jpg
