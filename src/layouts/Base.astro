@@ -5,11 +5,14 @@ import '../styles/global.css';
 interface Props {
   title: string;
   description?: string;
+  image?: string; // 記事ごとのOGP画像（サイト内パス）
+  ogType?: 'website' | 'article';
 }
-const { title, description = '大分県の郷土史を、イラストとともにたどる読み物サイト' } = Astro.props;
+const { title, description = '大分県の郷土史を、イラストとともにたどる読み物サイト', image, ogType = 'website' } = Astro.props;
 
 // OGP用の絶対URL（astro.config の site 設定から生成。未設定時は相対パス）
-const ogImage = Astro.site ? new URL('ogp.png', Astro.site).href : '/ogp.png';
+const ogPath = image ?? '/ogp.png';
+const ogImage = Astro.site ? new URL(ogPath, Astro.site).href : ogPath;
 const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site).href : undefined;
 ---
 
@@ -27,7 +30,7 @@ const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site).href : un
     <!-- OGP -->
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
-    <meta property="og:type" content="website" />
+    <meta property="og:type" content={ogType} />
     <meta property="og:image" content={ogImage} />
     <meta property="og:site_name" content="豊の国・大分 郷土史" />
     <meta property="og:locale" content="ja_JP" />

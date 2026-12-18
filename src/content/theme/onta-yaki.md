@@ -2,7 +2,7 @@
 title: 小鹿田焼 — 谷あいの里に響く唐臼の音
 subtitle: 300年、手仕事を守ってきた焼き物の里
 description: 日田の谷あいの集落、皿山で、江戸時代から焼き続けられてきた小鹿田焼。水の力で土をつく唐臼、一子相伝の技、民藝運動との出会いを、国の重要無形文化財という角度からたどります。
-order: 8
+order: 9
 icon: taimatsu
 photo:
   src: /images/onta-karausu.jpg

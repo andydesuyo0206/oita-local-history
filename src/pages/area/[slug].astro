@@ -16,7 +16,7 @@ const { entry } = Astro.props;
 const { Content } = await render(entry);
 ---
 
-<Base title={`${entry.data.title} — 豊の国・大分 郷土史`} description={entry.data.description}>
+<Base title={`${entry.data.title} — 豊の国・大分 郷土史`} description={entry.data.description} image={entry.data.photo?.src} ogType="article">
   <ArticleDetail entry={entry} kind="地域">
     <Content />
   </ArticleDetail>

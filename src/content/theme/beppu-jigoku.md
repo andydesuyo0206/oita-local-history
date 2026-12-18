@@ -2,7 +2,7 @@
 title: 別府地獄めぐり — 「地獄」と呼ばれた湯けむりの観光史
 subtitle: 近づけなかった熱泥と熱湯が、名所になるまで
 description: 青、赤、白と、さまざまな色の湯が噴き出す別府の「地獄」。古い記録から、観光地として整えられた近代、国の名勝に指定された2009年までの歩みをたどります。
-order: 15
+order: 16
 icon: yukemuri
 photo:
   src: /images/umi-jigoku.jpg

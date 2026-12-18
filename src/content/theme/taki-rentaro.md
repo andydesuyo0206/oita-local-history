@@ -2,7 +2,7 @@
 title: 瀧廉太郎 — 「荒城の月」を遺した作曲家
 subtitle: 竹田で過ごした少年期と、23年の生涯
 description: 「荒城の月」「花」「お正月」を作曲した瀧廉太郎。日出藩の家老の家に生まれ、少年期の2年半を竹田で過ごし、留学先で肺結核にかかって、23歳で大分市で亡くなりました。
-order: 14
+order: 15
 icon: castle
 photo:
   src: /images/taki-rentaro-kinenkan.jpg

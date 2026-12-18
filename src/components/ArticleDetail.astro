@@ -3,6 +3,7 @@
 import type { CollectionEntry } from 'astro:content';
 import KyodoIcon from './svg/KyodoIcon.astro';
 import SpotCard from './SpotCard.astro';
+import { getCollection } from 'astro:content';
 
 interface Props {
   entry: CollectionEntry<'area'> | CollectionEntry<'theme'>;
@@ -10,6 +11,16 @@ interface Props {
 }
 const { entry, kind } = Astro.props;
 const { title, subtitle, icon, spots, sources, photo } = entry.data;
+
+// 本文中の内部リンク（/area/xxx/ ・ /theme/xxx/）から「あわせて読む」を自動生成
+const [allAreas, allThemes] = await Promise.all([getCollection('area'), getCollection('theme')]);
+const self = (kind === '地域' ? '/area/' : '/theme/') + entry.id + '/';
+const hrefs = [...new Set([...(entry.body ?? '').matchAll(/\]\((\/(?:area|theme)\/[a-z0-9-]+\/)\)/g)].map((m) => m[1]))].filter((h) => h !== self);
+const related = hrefs.flatMap((h) => {
+  const [, type, id] = h.split('/');
+  const hit = (type === 'area' ? allAreas : allThemes).find((e) => e.id === id);
+  return hit ? [{ href: h, title: hit.data.title, subtitle: hit.data.subtitle }] : [];
+});
 ---
 
 <article class="container article">
@@ -52,6 +63,22 @@ const { title, subtitle, icon, spots, sources, photo } = entry.data;
             <SpotCard name={s.name} note={s.note} />
           ))}
         </div>
+      </section>
+    )
+  }
+
+  {
+    related.length > 0 && (
+      <section class="related">
+        <h2 class="sources-heading">あわせて読む</h2>
+        <ul>
+          {related.map((r) => (
+            <li>
+              <a href={r.href}>{r.title}</a>
+              <span class="related-sub">{r.subtitle}</span>
+            </li>
+          ))}
+        </ul>
       </section>
     )
   }
@@ -170,6 +197,21 @@ const { title, subtitle, icon, spots, sources, photo } = entry.data;
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
     gap: 1rem;
+  }
+  .related {
+    margin-top: 3rem;
+  }
+  .related ul {
+    list-style: none;
+    padding: 0;
+  }
+  .related li {
+    margin: 0.5rem 0;
+  }
+  .related-sub {
+    display: block;
+    font-size: 0.82rem;
+    color: var(--sumi-usui);
   }
   .sources {
     margin-top: 3rem;

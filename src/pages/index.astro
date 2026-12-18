@@ -29,6 +29,13 @@ const themes = (await getCollection('theme')).sort((a, b) => a.data.order - b.da
     </div>
   </section>
 
+  <!-- 記事検索 -->
+  <div class="container search-wrap">
+    <label class="search-label" for="article-search">記事をさがす</label>
+    <input id="article-search" class="search-input" type="search" placeholder="例：宗麟、温泉、石仏" autocomplete="off" />
+    <p id="search-count" class="search-count" aria-live="polite"></p>
+  </div>
+
   <!-- 年表 -->
   <div class="container section">
     <Timeline />
@@ -76,7 +83,51 @@ const themes = (await getCollection('theme')).sort((a, b) => a.data.order - b.da
   </div>
 </Base>
 
+<script>
+  // 記事カードを、入力文字（スペース区切りでAND）で絞り込む
+  const input = document.getElementById('article-search') as HTMLInputElement | null;
+  const count = document.getElementById('search-count');
+  const cards = document.querySelectorAll<HTMLElement>('.article-card');
+  input?.addEventListener('input', () => {
+    const words = input.value.toLowerCase().split(/[\s　]+/).filter(Boolean);
+    let shown = 0;
+    cards.forEach((c) => {
+      const hit = words.every((w) => (c.textContent ?? '').toLowerCase().includes(w));
+      c.style.display = hit ? '' : 'none';
+      if (hit) shown++;
+    });
+    if (count) count.textContent = words.length ? `${shown}件の記事が見つかりました` : '';
+  });
+</script>
+
 <style>
+  .search-wrap {
+    padding-top: 2rem;
+    padding-bottom: 0.5rem;
+  }
+  .search-label {
+    display: block;
+    font-size: 0.85rem;
+    letter-spacing: 0.1em;
+    color: var(--sumi-usui);
+    margin-bottom: 0.4rem;
+  }
+  .search-input {
+    width: 100%;
+    max-width: 28rem;
+    padding: 0.6rem 0.9rem;
+    border: 1px solid var(--line);
+    border-radius: 3px;
+    background: var(--washi);
+    font: inherit;
+    color: var(--sumi);
+  }
+  .search-count {
+    margin-top: 0.4rem;
+    font-size: 0.85rem;
+    color: var(--shu);
+    min-height: 1.2em;
+  }
   .hero {
     border-bottom: 1px solid var(--line);
     background:
