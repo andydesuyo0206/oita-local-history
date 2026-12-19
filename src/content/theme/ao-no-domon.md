@@ -2,7 +2,7 @@
 title: 青の洞門 — 鑿ひとつで山を貫いた僧
 subtitle: 禅海和尚、三十年の誓願
 description: 断崖の鎖の道に心を痛めた僧が、ノミと槌で掘り進めたと伝わる手掘りの隧道。菊池寛の小説と、福澤諭吉が守った風景の物語です。
-order: 11
+order: 13
 icon: saka
 photo:
   src: /images/ao-no-domon.jpg

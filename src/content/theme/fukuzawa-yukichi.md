@@ -2,7 +2,7 @@
 title: 福澤諭吉と中津 — 「門閥制度は親の敵」
 subtitle: 下級武士の子が、故郷に残したもの
 description: 中津藩の下級武士の子に生まれ、長崎・大坂・江戸で学んで慶應義塾を興した福澤諭吉。故郷の中津に英学校をつくらせ、『学問のすゝめ』を書いた足跡をたどります。
-order: 14
+order: 16
 icon: school
 photo:
   src: /images/fukuzawa-kyukyo.jpg
