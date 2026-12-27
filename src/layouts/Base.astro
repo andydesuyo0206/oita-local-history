@@ -1,6 +1,7 @@
 ---
 // 共通レイアウト：ヘッダー・フッター・和風テーマ
 import '../styles/global.css';
+import { SITE_NAME } from '../lib/site';
 
 interface Props {
   title: string;
@@ -14,11 +15,10 @@ const { title, description = '大分県の郷土史を、イラストととも�
 const ogPath = image ?? '/ogp.png';
 const ogImage = Astro.site ? new URL(ogPath, Astro.site).href : ogPath;
 // 構造化データ（JSON-LD）：記事は Article + BreadcrumbList、トップは WebSite
-const siteName = '豊の国・大分 郷土史';
-const headline = title.replace(/ — 豊の国・大分 郷土史$/, '');
+const headline = title.replace(new RegExp(` — ${SITE_NAME}$`), '');
 const siteUrl = Astro.site?.href;
-const pageUrl = Astro.site ? new URL(Astro.url.pathname, Astro.site).href : undefined;
-const publisher = { '@type': 'Organization', name: siteName, url: siteUrl };
+const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site).href : undefined;
+const publisher = { '@type': 'Organization', name: SITE_NAME, url: siteUrl };
 const jsonLd =
   ogType === 'article'
     ? [
@@ -29,7 +29,7 @@ const jsonLd =
           description,
           image: ogImage,
           inLanguage: 'ja',
-          mainEntityOfPage: pageUrl,
+          mainEntityOfPage: canonical,
           author: publisher,
           publisher,
         },
@@ -37,20 +37,19 @@ const jsonLd =
           '@context': 'https://schema.org',
           '@type': 'BreadcrumbList',
           itemListElement: [
-            { '@type': 'ListItem', position: 1, name: siteName, item: siteUrl },
-            { '@type': 'ListItem', position: 2, name: headline, item: pageUrl },
+            { '@type': 'ListItem', position: 1, name: SITE_NAME, item: siteUrl },
+            { '@type': 'ListItem', position: 2, name: headline, item: canonical },
           ],
         },
       ]
     : {
         '@context': 'https://schema.org',
         '@type': 'WebSite',
-        name: siteName,
+        name: SITE_NAME,
         url: siteUrl,
         inLanguage: 'ja',
         description,
       };
-const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site).href : undefined;
 ---
 
 <!doctype html>
@@ -69,7 +68,7 @@ const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site).href : un
     <meta property="og:description" content={description} />
     <meta property="og:type" content={ogType} />
     <meta property="og:image" content={ogImage} />
-    <meta property="og:site_name" content="豊の国・大分 郷土史" />
+    <meta property="og:site_name" content={SITE_NAME} />
     <meta property="og:locale" content="ja_JP" />
     {canonical && <meta property="og:url" content={canonical} />}
     <meta name="twitter:card" content="summary_large_image" />
@@ -81,7 +80,7 @@ const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site).href : un
       <div class="header-inner container">
         <a href="/" class="site-title">
           <span class="title-mark">豊</span>
-          <span class="title-text">豊の国・大分 郷土史</span>
+          <span class="title-text">{SITE_NAME}</span>
         </a>
         <nav class="site-nav">
           <a href="/#nenpyo">年表</a>
@@ -100,7 +99,7 @@ const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site).href : un
         <p class="footer-note">
           本サイトの記述は、自治体・観光協会などの情報や Wikipedia などをもとにしています。各記事末尾の「出典」をご参照ください。
         </p>
-        <p class="footer-copy">豊の国・大分 郷土史</p>
+        <p class="footer-copy">{SITE_NAME}</p>
       </div>
     </footer>
 
