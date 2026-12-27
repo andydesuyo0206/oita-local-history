@@ -1,9 +1,9 @@
 ---
 // 記事詳細の共通表示：見出し + 本文 + 「訪ねるなら」+ 出典
-import type { CollectionEntry } from 'astro:content';
+import { getCollection, type CollectionEntry } from 'astro:content';
 import KyodoIcon from './svg/KyodoIcon.astro';
 import SpotCard from './SpotCard.astro';
-import { getCollection } from 'astro:content';
+import { articlePath } from '../lib/site';
 
 interface Props {
   entry: CollectionEntry<'area'> | CollectionEntry<'theme'>;
@@ -14,8 +14,10 @@ const { title, subtitle, icon, spots, sources, photo } = entry.data;
 
 // 本文中の内部リンク（/area/xxx/ ・ /theme/xxx/）から「あわせて読む」を自動生成
 const [allAreas, allThemes] = await Promise.all([getCollection('area'), getCollection('theme')]);
-const self = (kind === '地域' ? '/area/' : '/theme/') + entry.id + '/';
-const hrefs = [...new Set([...(entry.body ?? '').matchAll(/\]\((\/(?:area|theme)\/[a-z0-9-]+\/)\)/g)].map((m) => m[1]))].filter((h) => h !== self);
+const self = articlePath(entry.collection, entry.id);
+const internalLinks = (entry.body ?? '').matchAll(/\]\((\/(?:area|theme)\/[a-z0-9-]+\/)\)/g);
+const uniqueHrefs = [...new Set([...internalLinks].map((m) => m[1]))];
+const hrefs = uniqueHrefs.filter((h) => h !== self);
 const related = hrefs.flatMap((h) => {
   const [, type, id] = h.split('/');
   const hit = (type === 'area' ? allAreas : allThemes).find((e) => e.id === id);

@@ -1,27 +1,14 @@
 // コンテンツコレクション定義：地域別（area）とテーマ別（theme）
 import { defineCollection, z } from 'astro:content';
 import { glob } from 'astro/loaders';
+import { ICON_NAMES } from './lib/icons';
 
 const articleSchema = z.object({
   title: z.string(),
   subtitle: z.string(),
   description: z.string(),
   order: z.number().default(0),
-  icon: z.enum([
-    'torii',
-    'ship',
-    'sekibutsu',
-    'castle',
-    'yukemuri',
-    'cross',
-    'school',
-    'stadium',
-    'taimatsu',
-    'mizushiro',
-    'saka',
-    'yamajiro',
-    'yufudake',
-  ]),
+  icon: z.enum(ICON_NAMES),
   // 記事トップの写真（Wikimedia Commons等。クレジット表記必須）
   photo: z
     .object({

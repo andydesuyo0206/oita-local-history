@@ -3,21 +3,10 @@
 // torii=鳥居 / ship=南蛮船 / sekibutsu=磨崖仏 / castle=岡城の石垣と月 / yukemuri=湯けむり
 // cross=キリシタン / school=私塾 / stadium=スタジアム / taimatsu=修正鬼会の松明
 // mizushiro=中津城（水城） / saka=杵築の石畳坂 / yamajiro=佐伯城（山城と海）
+import type { IconName } from '../../lib/icons';
+
 interface Props {
-  name:
-    | 'torii'
-    | 'ship'
-    | 'sekibutsu'
-    | 'castle'
-    | 'yukemuri'
-    | 'cross'
-    | 'school'
-    | 'stadium'
-    | 'taimatsu'
-    | 'mizushiro'
-    | 'saka'
-    | 'yamajiro'
-    | 'yufudake';
+  name: IconName;
   size?: number;
 }
 const { name, size = 96 } = Astro.props;

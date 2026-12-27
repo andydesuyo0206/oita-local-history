@@ -1,26 +1,14 @@
 ---
 // 記事一覧用カード（地域・テーマ共通）
 import KyodoIcon from './svg/KyodoIcon.astro';
+import type { IconName } from '../lib/icons';
 
 interface Props {
   href: string;
   title: string;
   subtitle: string;
   description: string;
-  icon:
-    | 'torii'
-    | 'ship'
-    | 'sekibutsu'
-    | 'castle'
-    | 'yukemuri'
-    | 'cross'
-    | 'school'
-    | 'stadium'
-    | 'taimatsu'
-    | 'mizushiro'
-    | 'saka'
-    | 'yamajiro'
-    | 'yufudake';
+  icon: IconName;
 }
 const { href, title, subtitle, description, icon } = Astro.props;
 ---
